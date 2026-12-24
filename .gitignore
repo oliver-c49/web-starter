@@ -1,0 +1,7 @@
+# local ignores - oliver-c49
+*.swo
+.cache/
+.direnv/
+node_modules/
+dist/
+.DS_Store
